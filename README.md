@@ -46,7 +46,7 @@ sms-spam-classifier/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/sms-spam-classifier.git
+git clone https://github.com/samiyatanveer/sms-spam-classifier.git
 cd sms-spam-classifier
 ```
 
@@ -138,16 +138,11 @@ Enter a message (or 'quit'): quit
 
 ---
 
-## 📖 Learn More
-
-See [`CODE_EXPLAINED.md`](CODE_EXPLAINED.md) for a detailed, line-by-line explanation of every part of the code — ideal if you are learning ML or NLP.
-
----
 
 ## 🙋 Author
 
 **Your Name**
-- GitHub: [@your-username](https://github.com/your-username)
+- GitHub: [@samiyatanveer](https://github.com/samiyatanveer)
 
 ---
 
